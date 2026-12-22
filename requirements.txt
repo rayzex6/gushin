@@ -1,0 +1,6 @@
+Flask
+Flask-Cors
+PySide6
+mcp
+requests
+uvicorn

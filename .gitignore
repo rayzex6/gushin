@@ -1,0 +1,14 @@
+.venv/
+.idea/
+build/
+dist/
+__pycache__/
+*.py[cod]
+
+server_data/
+exe приложение/
+установщик слаудпаб/
+*.db
+*.sqlite*
+*.exe
+*.msi
